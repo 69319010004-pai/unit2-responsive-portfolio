@@ -1,10 +1,38 @@
 @import "tailwindcss";
 
-@theme {
-  --color-brand: #2563eb;
-  --color-brand-dark: #1d4ed8;
+:root {
+  --bg-luxury: #09090b;
+  --surface-luxury: #121216;
+  --gold-primary: #d4af37;
+  --gold-light: #f3e5ab;
 }
 
-html {
-  scroll-behavior: smooth;
+body {
+  background-color: var(--bg-luxury);
+  color: #f4f4f5;
+  background-image: 
+    radial-gradient(circle at 15% 15%, rgba(212, 175, 55, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 85% 85%, rgba(212, 175, 55, 0.06) 0%, transparent 45%);
+  min-height: 100vh;
+}
+
+/* ข้อความไล่เฉดสีทองหรูหรา */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 50%, #aa8220 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* การ์ดกระจกดำขอบทองบางๆ */
+.luxury-card {
+  background: linear-gradient(145deg, rgba(24, 24, 29, 0.9), rgba(14, 14, 17, 0.95));
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.8);
+  transition: all 0.3s ease;
+}
+
+.luxury-card:hover {
+  border-color: rgba(212, 175, 55, 0.6);
+  box-shadow: 0 12px 35px -8px rgba(212, 175, 55, 0.15);
+  transform: translateY(-2px);
 }
